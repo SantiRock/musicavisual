@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  color: white;
+  background-color: rgb(9, 9, 9);
+  font-family: sans-serif;
+}
+
+h1 {
+  margin-bottom: 13px;
+  width: 100%;
+  font-size: 21dvw;
+  line-height: 0.89;
+  transform: skewX(-2deg);
+  cursor: pointer;
+  text-shadow:
+    -2px 2px cyan,
+     2px -2px magenta;
+  transform: skewX(-2deg);
+}
+
+a:hover {
+  cursor: pointer;
+  text-shadow:
+     1px -1px magenta;
+  transform: skewX(-2deg);
+}
+
+h2 {
+  font-weight: 300;
+  font-size: 7dvw;
+  cursor: pointer;
+}
+
+main {
+  padding: 20px 0px;
+}
+
+a {
+  color: aquamarine;
+  text-decoration: none;
+}
+
+p {
+  margin-bottom: 7px;
+}
+
+footer p {
+  font-size:14px;
+  color: rgb(191, 191, 191);
+}

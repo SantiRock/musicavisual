@@ -1,0 +1,46 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: auto;
+    padding: 20px 30px;
+    min-width: 320px;
+    min-height: calc(100dvh - 40px);
+}
+
+.header {
+    display: flex;
+}
+
+.email {
+    color:rgba(127, 255, 212, 0.614);
+}
+
+.nav__langs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.nav__lang {
+  background: none;
+  border: none;
+  font-size: 0.85rem;
+  color: currentColor;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.nav__lang:hover,
+.nav__lang:focus-visible {
+  opacity: 1;
+}
+
+.nav__lang--active {
+  opacity: 1;
+}
